@@ -17,8 +17,9 @@ Instead of sitting around doing nothing, students could use that time to partici
 -python3 main.py
 # Files
 - README.md
-- activities.json
-- .py
+- main_code_Activity_Generator_.py
+- testlog.pdf
+- HW5_video.mp3
 # Usage
 - 1. Run the program
 - 2. Select prompt options
