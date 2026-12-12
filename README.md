@@ -16,7 +16,9 @@ Instead of sitting around doing nothing, students could use that time to partici
 # Run command
 -python3 main.py
 # Files
--
+-README.md
+-activities.json
+-.py
 # Usage
 -1. Run the program
 -2. Select prompt options
@@ -25,7 +27,8 @@ Instead of sitting around doing nothing, students could use that time to partici
 -5. View activities
 
 # Known limitations
--
+- Duplicate activities can be added.
+- Favoriting and rating things may get confused
 # Contribution summary
 ## Josslyn Marx 
 -1. Application proposal contributer
