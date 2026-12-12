@@ -27,11 +27,11 @@ Instead of sitting around doing nothing, students could use that time to partici
 # Known limitations
 -
 # Contribution summary
--##Josslyn Marx 
+## Josslyn Marx 
 -1. Application proposal contributer
 -2. Initial code writer
 -3. ReadMe contributer
--##Trey Hommertzheim 
+## Trey Hommertzheim
 -1. Application proposal contributer
 -2. Code checker and editor
 -3. ReadMe contributer
