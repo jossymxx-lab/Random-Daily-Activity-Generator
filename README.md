@@ -19,7 +19,7 @@ Instead of sitting around doing nothing, students could use that time to partici
 - README.md
 - main_code_Activity_Generator_.py
 - testlog.pdf
-- HW5_video.mp3
+- HW5_video.mp4
 # Usage
 - 1. Run the program
 - 2. Select prompt options
@@ -42,5 +42,12 @@ Instead of sitting around doing nothing, students could use that time to partici
 - 2. Code checker and editor
 - 3. ReadMe contributer
 - 4. video
-
-# commit references
+# Repository access
+ - https://github.com/jossymxx-lab/Random-Daily-mystery-Generator 
+# Commit references
+- [ff25f78673f21c039710d92da12896183878c676 - file adjustment](https://github.com/jossymxx-lab/Random-Daily-mystery-Generator/commit/ff25f78673f21c039710d92da12896183878c676)
+- [65ae893ab2cf89cddeab9a09b15cd538b396bace - spacing](https://github.com/jossymxx-lab/Random-Daily-mystery-Generator/commit/65ae893ab2cf89cddeab9a09b15cd538b396bace)
+- [e80cd038ee480bc26a27d0ada2aed40d9bf71577 - minor update](https://github.com/jossymxx-lab/Random-Daily-mystery-Generator/commit/e80cd038ee480bc26a27d0ada2aed40d9bf71577)
+- [812fb4b92b7d0c39dfa9e515d3a6bb5c24cc61c9 - ## change](https://github.com/jossymxx-lab/Random-Daily-mystery-Generator/commit/812fb4b92b7d0c39dfa9e515d3a6bb5c24cc61c9)
+- [934bdcd5762a2f5639e47d51f3725247e85648d5 - Added to README](https://github.com/jossymxx-lab/Random-Daily-mystery-Generator/commit/934bdcd5762a2f5639e47d51f3725247e85648d5)
+- [bfb5de9407b4213488a835b91ed994602669605c - Initial commit](https://github.com/jossymxx-lab/Random-Daily-mystery-Generator/commit/bfb5de9407b4213488a835b91ed994602669605c)
