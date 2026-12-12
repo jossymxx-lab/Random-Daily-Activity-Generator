@@ -35,9 +35,12 @@ Instead of sitting around doing nothing, students could use that time to partici
 - 1. Application proposal contributer
 - 2. Initial code writer
 - 3. ReadMe contributer
+- 4. testlog creator
+- 5. video
 ## Trey Hommertzheim
 - 1. Application proposal contributer
 - 2. Code checker and editor
 - 3. ReadMe contributer
+- 4. video
 
 # commit references
